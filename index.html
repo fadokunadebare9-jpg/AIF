@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>AIF UNIQUE CONCEPT</title>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+        <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f5f5f5;
+  color: #333333;
+}
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+}
+nav {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-logo {
+  color: #004080;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.nav-links a {
+  color: #333333;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #004080;
+}
+.hero {
+  background-color: #004080;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #ffffff;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 18px;
+  color: #a8c8f0;
+  margin-bottom: 35px;
+}
+
+button {
+  background-color: #ff8c00;
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #cc7000;
+}
+.services {
+  padding: 70px 40px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.services h2 {
+  font-size: 36px;
+  color: #004080;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #888888;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.service-card {
+  background-color: #f5f5f5;
+  width: 230px;
+  padding: 30px 20px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+  border-bottom: 3px solid #004080;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+}
+
+.service-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #004080;
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+.service-card p {
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.about {
+  padding: 70px 40px;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  max-width: 550px;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about-stats {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  background-color: #004080;
+  padding: 30px 25px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 120px;
+}
+
+.stat h3 {
+  font-size: 36px;
+  color: #ff8c00;
+  margin-bottom: 5px;
+}
+
+.stat p {
+  color: #ffffff;
+  font-size: 13px;
+}
+.contact {
+  padding: 70px 40px;
+  background-color: #004080;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 36px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.contact .section-subtitle {
+  color: #a8c8f0;
+  margin-bottom: 40px;
+}
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.contact-card {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  border-radius: 8px;
+  width: 220px;
+  transition: transform 0.3s;
+}
+
+.contact-card:hover {
+  transform: scale(1.05);
+}
+
+.contact-icon {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.contact-card h3 {
+  color: #004080;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.contact-card p {
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.8;
+}
+/* FOOTER */
+footer {
+  background-color: #001f40;
+  color: #ffffff;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px 40px;
+}
+
+.footer-brand h3 {
+  font-size: 20px;
+  color: #ff8c00;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  color: #a8c8f0;
+  font-size: 14px;
+  max-width: 250px;
+  line-height: 1.8;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  color: #ff8c00;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.footer-links a {
+  display: block;
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+  color: #ff8c00;
+}
+
+.footer-contact p {
+  color: #cccccc;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #003060;
+  color: #888888;
+  font-size: 13px;
+}
+        </style>
+    </head>
+    <body>
+        <nav>
+      <div class="nav-logo">AIF Unique Concept</div>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+    </nav>
+     <div class="hero">
+      <h1>Fuelling Nigeria's Future</h1>
+      <p>Reliable supply and distribution of petroleum products across Nigeria</p>
+      <button>Get In Touch</button>
+    </div>
+    <!-- SERVICES -->
+<div class="services">
+  <h2>Our Services</h2>
+  <p class="section-subtitle">We deliver quality petroleum products across Nigeria</p>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">⛽</div>
+      <h3>Petrol & Diesel Supply</h3>
+      <p>Reliable supply of Premium Motor Spirit and Automotive Gas Oil to filling stations and bulk buyers across Nigeria.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🛢️</div>
+      <h3>Lubricants</h3>
+      <p>Distribution of high quality engine oils and industrial lubricants for vehicles, machinery and equipment.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🔵</div>
+      <h3>Gas Distribution</h3>
+      <p>Safe and efficient supply of Liquefied Petroleum Gas for domestic, commercial and industrial use.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🚚</div>
+      <h3>Bulk Distribution</h3>
+      <p>Large scale petroleum product distribution with our trusted logistics network across all regions of Nigeria.</p>
+    </div>
+    <!-- ABOUT -->
+<div class="about">
+  <div class="about-text">
+    <h2>Who We Are</h2>
+    <p>AIF Unique Concept is a Nigerian petroleum products company committed to the reliable supply and distribution of fuel, gas and lubricants across the country.</p>
+    <p>We work with filling stations, industries, logistics companies and households to ensure that energy products reach where they are needed — on time and at the right quality.</p>
+    <p>Based in Nigeria, we understand the local market and are built to serve it with integrity and efficiency.</p>
+  </div>
+  <div class="about-stats">
+    <div class="stat">
+      <h3>500+</h3>
+      <p>Clients Served</p>
+    </div>
+    <div class="stat">
+      <h3>25+</h3>
+      <p>States Covered</p>
+    </div>
+    <div class="stat">
+      <h3>15+</h3>
+      <p>Years Experience</p>
+    </div>
+    <!-- CONTACT -->
+<div class="contact">
+  <h2>Get In Touch</h2>
+  <p class="section-subtitle">Reach out to us for orders, partnerships or enquiries</p>
+ <div class="contact-grid">
+<div class="contact-card">
+      <div class="contact-icon">📞</div>
+      <h3>Call Us</h3>
+      <p>08028342888</p>
+      <p>07033373736</p>
+    </div>
+ <div class="contact-card">
+      <div class="contact-icon">📧</div>
+      <h3>Email Us</h3>
+      <p>fadokuntaiwo@gmail.com</p>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-icon">📍</div>
+      <h3>Based in Warri,Delta state</h3>
+      <p>Nigeria</p>
+    </div>
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h3>AIF Unique Concept</h3>
+      <p>Fuelling Nigeria's Future with reliability, integrity and efficiency.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>📞 08028342888</p>
+      <p>📞 07033373736</p>
+      <p>📧 fadokuntaiwo@gmail.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 AIF Unique Concept. All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
